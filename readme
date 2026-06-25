@@ -1,0 +1,60 @@
+# CV Interactif — Oumou Kalsoum Sarr
+
+## Description
+CV interactif personnel réalisé dans le cadre du module
+Développement Web — Licence 2 Génie Logiciel,
+Université Iba Der Thiam de Thiès.
+Ce projet reflète mon parcours académique, mes compétences
+techniques et mes projets réalisés en tant qu'étudiante
+en informatique à Thiès, Sénégal.
+
+## Technologies utilisées
+- HTML5 (balises sémantiques)
+- CSS3 (Flexbox, transitions, responsive design)
+- JavaScript Vanilla (IntersectionObserver, localStorage)
+- Font Awesome (icônes)
+- FlagCDN (drapeaux des langues)
+
+## Fonctionnalités
+- Mode sombre / clair sauvegardé dans localStorage
+- Menu hamburger sur mobile
+- Barres de compétences animées au scroll
+- Formulaire de contact avec validation côté client
+- Bouton retour en haut de page
+- Contacts entourés dans le header
+- Design responsive (mobile et desktop)
+- Drapeaux des langues via images PNG
+
+## Difficultés rencontrées
+- Compréhension et mise en place de l'IntersectionObserver
+  pour l'animation des barres de compétences
+- Gestion des chemins relatifs entre les fichiers
+  HTML, CSS et JS
+- Adaptation du mode sombre sur tous les éléments
+  sans répéter les propriétés CSS
+
+## Comment ouvrir
+1. Télécharger le dossier complet
+2. Ouvrir le fichier index.html dans un navigateur
+   (Chrome ou Firefox recommandé)
+3. Aucune installation requise
+
+## Arborescence
+mon-cv/
+├── index.html
+├── CSS/
+│   └── cv.css
+├── JS/
+│   └── Page1.js
+├── IMAGES/
+│   ├── photo-profil.jpg
+│   ├── sn.png
+│   ├── fr.png
+│   └── us.png
+└── README.md
+
+## Auteur
+Oumou Kalsoum Sarr
+Licence 2 Génie Logiciel — Université Iba Der Thiam de Thiès
+oumoukalsoumsarr79@gmail.com
+2025

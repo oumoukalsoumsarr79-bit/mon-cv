@@ -1,0 +1,544 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color:#F5F5F5 ;
+    color: black;
+}
+/* DARK MODE */
+
+/* FOND TRÈS FONCÉ — page générale */
+body.dark {
+    background-color: #1a1a2e;
+    color: #FFFFFF;
+}
+
+/* FOND VIOLET NUIT */
+body.dark nav,
+body.dark .for,
+body.dark .exp,
+body.dark .projet,
+body.dark .langue,
+body.dark footer,
+body.dark .champ input,
+body.dark .champ textarea,
+body.dark .barre {
+    background-color: #2d1b69;
+}
+
+/* FOND VIOLET FONCÉ */
+body.dark header,
+body.dark .interet {
+    background-color: #5B21B6;
+}
+
+/* FOND MEDIUMPURPLE */
+body.dark h2,
+body.dark #retour-haut,
+body.dark #envoyer {
+    background-color: mediumpurple;
+}
+
+/* h2 du header — transparent pour hériter du header */
+body.dark header h2 {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+/* TEXTE BLANC */
+body.dark #about p,
+body.dark .lieu,
+body.dark .exp p,
+body.dark .projet p,
+body.dark .projet li,
+body.dark .langue .niveau,
+body.dark .champ label,
+body.dark footer p,
+body.dark .champ textarea,
+body.dark input,
+body.dark #formation .for p {
+    color: #FFFFFF;
+}
+
+/* TEXTE VIOLET CLAIR */
+body.dark .nav-liens a,
+body.dark .exp h3,
+body.dark .projet h3,
+body.dark .langue .nom,
+body.dark .reseaux a,
+body.dark #formation .for h3 {
+    color: #EDE9FE;
+}
+
+/* BORDURES */
+body.dark .langue,
+body.dark .champ input,
+body.dark .champ textarea {
+    border-color: mediumpurple;
+}
+
+/* BOUTON DARK MODE */
+body.dark #btn-dark {
+    background-color: #EDE9FE;
+    color: #5B21B6;
+}
+
+/* BOUTON ENVOYER HOVER */
+body.dark #envoyer:hover {
+    background-color: #EDE9FE;
+    color: #5B21B6;
+}
+
+nav {
+    background-color: #5B21B6; /* foncé */
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+.nav-liens {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-liens a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.nav-liens a:hover {
+    color:#555555 ;
+}
+
+#btn-dark {
+    background-color: white;
+    color:#5B21B6;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+#hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+#hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: white;
+    border-radius: 3px;
+}
+header {
+    background-color: mediumpurple; 
+    color: white;
+    text-align: center;
+    padding: 120px 20px 60px;
+    position: relative;
+    overflow: hidden;
+}
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+header h2 {
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+    background: none;
+    color: white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+header span{
+    background-color: rgba(255, 255, 255, 0.3);
+    text-align: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: 0.5px rgba(255, 255, 255, 0.4);
+    color: white;
+    font-size: 0.9rem;
+}
+
+.photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+    margin-bottom: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* MAIN */
+main {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+
+/* H2 */
+h2 {
+    background-color: #5B21B6;
+    color: white;
+    padding: 10px ;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+
+/*  ABOUT */
+#about p {
+    line-height: 1.8;
+    color: #555555;
+}
+
+
+/*FORMATION*/
+#formation ul {
+    list-style: none;
+    padding: 0;
+}
+
+#formation li {
+    margin-bottom: 15px;
+    color: black;
+}
+.lieu{
+    font-size: 0.88rem;
+    color: #555555;
+    line-height: 1.7;
+}
+.for h3 {
+    font-size: 1rem;
+    color: #5B21B6;
+    margin-bottom: 8px;
+}
+
+
+
+/*COMPÉTENCES*/
+.competence {
+    margin-bottom: 15px;
+}
+
+.c1 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.c1 span {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* La barre grise */
+.barre {
+    width: 100%;
+    height: 10px;
+    background-color:#555555;
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+/* Le remplissage */
+.remplissage {
+    height: 100%;
+    width: 0%;
+   background-color: mediumpurple; 
+    border-radius: 99px;
+    transition: width 1.2s ease;
+}
+
+
+/*EXPÉRIENCES*/
+.exp {
+    background-color: white;
+    border-left: 4px solid mediumpurple;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+
+.exp h3 {
+    font-size: 1rem;
+    color: #5B21B6;
+    margin-bottom: 8px;
+}
+
+.exp p {
+    font-size: 0.88rem;
+    color: #555555;
+    line-height: 1.7;
+}
+/*Projets*/
+.projet{
+    background-color: white;
+    border-left: 4px solid mediumpurple;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+.projet h3 {
+    font-size: 1rem;
+    color: #5B21B6;
+    margin-bottom: 8px;
+}
+
+.projet p {
+    font-size: 0.88rem;
+    color: #555555;
+    line-height: 1.7;
+}
+.projet ul{
+    margin-left: 3%;
+}
+.projet li{
+    font-size: 0.88rem;
+    color: #555555;
+    line-height: 1.7;
+}
+
+/*LANGUES */
+.langues {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.langue {
+    background-color: white;
+    border: 2px solid mediumpurple;
+    border-radius: 10px;
+    padding: 15px 20px;
+    text-align: center;
+    min-width: 120px;
+}
+.drapeau{
+    width: 40px;
+    height: 30px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    margin: 0 auto 8px;
+}
+.nom{
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+.niveau{
+    font-size: 0.8rem;
+    color: mediumpurple;
+}
+/* INTÉRÊTS */
+.interets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.interet {
+    background-color: mediumpurple;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+.for{
+    background-color: white;
+    border-left: 4px solid mediumpurple;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+
+
+/* FORMULAIRE*/
+.champ {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.champ label {
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.champ input,
+.champ textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid mediumpurple;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-family: Arial, sans-serif;
+    margin-top: 5px;
+}
+
+.champ input:focus,
+.champ textarea:focus {
+    border-color: #5B21B6;
+}
+
+.champ textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+.erreur{
+    font-size: 0.78rem;
+    color: red;
+    display: none;
+}
+.erreur.visible{
+    display: block;
+}
+#envoyer {
+    background-color: #5B21B6; 
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#envoyer:hover {
+    background-color: mediumpurple;
+}
+#message-succes {
+    display: none;
+    color: green;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+#message-succes.visible {
+    display: block;
+}
+/*FOOTER*/
+footer {
+    background-color: #5B21B6; 
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.reseaux {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 12px;
+}
+
+.reseaux a {
+    color: white;
+    font-size: 1.4rem;
+    text-decoration: none;
+}
+
+.reseaux a:hover {
+    color: var(--violet-clair);
+}
+
+footer p {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.8);
+}
+
+
+/* RETOUR EN HAUT*/
+#retour-haut {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #5B21B6; 
+    color: white;
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 99;
+}
+
+#retour-haut.visible {
+    display: flex;
+}
+
+
+/* RESPONSIVE*/
+@media (max-width: 768px) {
+
+    .nav-liens {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: #5B21B6;
+        padding: 20px 30px;
+        gap: 15px;
+    }
+
+    .nav-liens.ouvert {
+        display: flex;
+    }
+
+    #hamburger {
+        display: flex;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    main {
+        padding: 20px 15px;
+    }
+}
